@@ -2,6 +2,8 @@
 
 An AI-built, fictional SaaS landing-page demonstration using React and Vite.
 
+[Open the working demo](https://israeldi.github.io/replypilot-demo-track-b/) · [Browser checks and screenshots](verification/README.md)
+
 The support product, inbox conversation and plan prices are illustrative. This project does not offer an actual AI support service, subscriptions, checkout or customer accounts. The working interactions are the savings calculator, monthly/yearly pricing toggle, responsive navigation and FAQ.
 
 ## Run
