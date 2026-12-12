@@ -29,6 +29,8 @@ Monthly labor-cost savings = hours saved × hourly staff cost.
 
 The estimate describes possible labor capacity. It excludes software costs, setup, monitoring and review time, and is not a guarantee of an actual cost reduction.
 
+See the [worked support savings example](https://israeldi.github.io/projects/support-savings-calculator/) for an estimate that accounts for human review time.
+
 Ticket count must be a nonnegative integer. Time and cost support decimals. All values must be finite and nonnegative; automation must be between 0 and 100. Invalid or overflowing input shows a field error rather than a misleading result.
 
 ## Illustrative pricing
