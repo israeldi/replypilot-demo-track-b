@@ -128,7 +128,17 @@ function App() {
 
       <section className="closing-section"><div className="wrap closing-inner"><div><p className="eyebrow">MAKE SPACE FOR WHAT MATTERS</p><h2>Your team's time<br/>is worth a closer look.</h2></div><div><p>Start with your everyday workload.<br/>See what the numbers have to say.</p><a className="button light" href="#calculator">Try the savings calculator <Icon/></a></div></div></section>
     </main>
-    <footer className="wrap footer"><Brand/><p>Fictional product. Illustrative prices. Working demo.</p><a href="#home">Back to top ↑</a></footer>
+    <footer className="wrap footer">
+      <Brand/>
+      <div>
+        <p>Fictional product. Illustrative prices. Working demo.</p>
+        <nav className="footer-links" aria-label="ReplyPilot resources">
+          <a href="https://israeldi.github.io/projects/support-savings-calculator/">Calculator walkthrough</a>
+          <a href="https://github.com/israeldi/replypilot-demo-track-b">Source code</a>
+        </nav>
+      </div>
+      <a href="#home">Back to top ↑</a>
+    </footer>
   </>;
 }
 createRoot(document.getElementById("root")).render(<React.StrictMode><App/></React.StrictMode>);
