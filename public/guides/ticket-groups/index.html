@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Estimate Support Automation Savings by Ticket Group | ReplyPilot Demo</title>
+  <meta name="description" content="Try a worked support automation estimate in the fictional ReplyPilot calculator. See why a queue-wide average can overstate time freed when easy and complex tickets differ.">
+  <link rel="canonical" href="https://israeldi.github.io/replypilot-demo-track-b/guides/ticket-groups/">
+  <link rel="alternate" type="application/atom+xml" title="Support automation ticket-group example updates" href="https://github.com/israeldi/replypilot-demo-track-b/commits/main/public/guides/ticket-groups.atom">
+  <style>
+    :root { color:#273b35; background:#f6f7f2; font:16px/1.55 system-ui,sans-serif; }
+    * { box-sizing:border-box; }
+    body { margin:0; }
+    main { max-width:48rem; padding:2rem 1.1rem 3rem; margin:auto; }
+    h1 { font:500 clamp(2.35rem,7.5vw,3.75rem)/1.05 Georgia,serif; margin:.85rem 0 .65rem; }
+    h2 { font-size:1.17rem; margin:1.7rem 0 .65rem; }
+    p { max-width:42rem; }
+    a { color:#205745; text-underline-offset:.2em; }
+    a:focus-visible { outline:3px solid #3a7f70; outline-offset:4px; }
+    .try { display:inline-block; padding:.64rem .95rem; border-radius:.5rem; background:#205745; color:white; text-decoration:none; font-weight:700; }
+    dl { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.65rem; margin:1.35rem 0; }
+    dl div { padding:1rem; border:1px solid #cad7ce; background:white; border-radius:.6rem; }
+    dt { font-size:.85rem; font-weight:650; }
+    dd { margin:.15rem 0 0; font:500 clamp(1.65rem,5vw,2.5rem)/1.1 Georgia,serif; }
+    table { width:100%; border-collapse:collapse; font: .86rem/1.4 system-ui,sans-serif; font-variant-numeric:tabular-nums; }
+    th,td { text-align:left; padding:.7rem .45rem; border-bottom:1px solid #cad7ce; }
+    th[scope="row"] { font-weight:600; }
+    .table-frame { overflow-x:auto; }
+    footer { margin-top:1.7rem; padding-top:1rem; border-top:1px solid #cad7ce; font-size:.9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <a href="../../">ReplyPilot Demo</a>
+    <h1>Estimate support savings by ticket group</h1>
+    <p>When quick and complex tickets have different automation rates, one queue-wide average can hide which work would actually be freed. Compare both approaches on the same fictional support queue.</p>
+    <a class="try" href="../../#calculator" target="_blank" rel="noopener">Try the live savings calculator</a>
+    <dl>
+      <div><dt>Using one queue average</dt><dd>10 hours</dd></div>
+      <div><dt>Using the two groups</dt><dd>6 hours</dd></div>
+    </dl>
+    <section aria-labelledby="compare">
+      <h2 id="compare">Run both estimates</h2>
+      <p>Use <strong>$30 per hour</strong> for each calculator run. Enter the three rows below one at a time. The first row uses the queue-wide average. The next two rows use each group’s own handling time and automation share.</p>
+      <div class="table-frame">
+        <table>
+          <thead><tr><th scope="col">Run</th><th scope="col">Monthly tickets</th><th scope="col">Minutes each</th><th scope="col">Automated</th><th scope="col">Hours freed</th><th scope="col">Labor value</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Entire queue</th><td>300</td><td>4</td><td>50%</td><td>10.0</td><td>$300</td></tr>
+            <tr><th scope="row">Quick tickets</th><td>240</td><td>2</td><td>60%</td><td>4.8</td><td>$144</td></tr>
+            <tr><th scope="row">Complex tickets</th><td>60</td><td>12</td><td>10%</td><td>1.2</td><td>$36</td></tr>
+            <tr><th scope="row" colspan="4">Sum of the two groups</th><td>6.0</td><td>$180</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Both approaches count 150 automated tickets. Of those, 144 are quick. The queue-wide run values every automated ticket at the four-minute average, even though most eligible tickets take two minutes. The group runs use the handling time of the work eligible for automation.</p>
+      <p>These figures estimate gross capacity on fictional inputs. Start with measured handling times from the groups you plan to automate, then <a href="https://israeldi.github.io/projects/support-savings-calculator/">account for review time and costs</a> separately.</p>
+    </section>
+    <footer><a href="https://github.com/israeldi/replypilot-demo-track-b/commits/main/public/guides/ticket-groups.atom">Follow this example in an Atom reader</a></footer>
+  </main>
+</body>
+</html>

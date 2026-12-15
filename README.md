@@ -31,6 +31,8 @@ The estimate describes possible labor capacity. It excludes software costs, setu
 
 See the [worked support savings example](https://israeldi.github.io/projects/support-savings-calculator/) for an estimate that accounts for human review time.
 
+[Try the worked two-group estimate](https://israeldi.github.io/replypilot-demo-track-b/guides/ticket-groups/) in the live calculator. [Follow updates to the example](https://github.com/israeldi/replypilot-demo-track-b/commits/main/public/guides/ticket-groups.atom) in an Atom reader.
+
 Ticket count must be a nonnegative integer. Time and cost support decimals. All values must be finite and nonnegative; automation must be between 0 and 100. Invalid or overflowing input shows a field error rather than a misleading result.
 
 ## Illustrative pricing
